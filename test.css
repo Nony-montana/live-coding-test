@@ -1,0 +1,68 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+nav{
+    background-color: white;
+}
+
+header{
+    margin-top: 100px;
+    /* align-items: center; */
+    text-align: center;
+}
+.mario{
+    text-decoration: none;
+    background-color: red;
+    padding: 15px 35px;
+    color: white;
+    font-size: 20px;
+    
+}
+
+section{
+    padding: 100px;
+    padding-top: 10px;
+
+
+}
+.sm{
+    padding-top: 40px;
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.car{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+   justify-content: center;
+}
+
+footer{
+    margin-top: 50px;
+}
+.luigi{
+     text-decoration: none;
+    background-color: red;
+    padding: 10px 35px;
+    color: white;
+    font-size: 20px;
+    /* margin-top: 70px; */
+    
+}
+.mlx{
+    margin-top: 100px;
+}
+.socials{
+    margin-top: 20px;
+}
+.f1{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    
+}
+.ferrari :hover{
+    color: red;
+}
